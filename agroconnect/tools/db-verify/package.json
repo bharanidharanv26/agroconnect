@@ -1,0 +1,12 @@
+{
+  "name": "agroconnect-db-verify",
+  "private": true,
+  "type": "module",
+  "description": "Runs AgroConnect Supabase migrations and RLS checks on embedded PostgreSQL (PGlite).",
+  "scripts": {
+    "verify": "node verify.mjs"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.4.0"
+  }
+}
